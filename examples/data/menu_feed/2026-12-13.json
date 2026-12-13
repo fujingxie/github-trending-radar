@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T10:25:42+08:00",
+  "entries": [
+    {
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "language": "JavaScript",
+      "stars_gained": 1416,
+      "analogy": "像按清单分轮检查代码风险的审计员",
+      "fact": "用于多阶段代码安全审计的 Agent Skill，输出可机器读取的核查结果",
+      "needs_review": false
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "language": "Rust",
+      "stars_gained": 649,
+      "analogy": "像用显卡绘制 Rust 应用界面的工具箱",
+      "fact": "面向 Rust 的开源 GPU 加速 UI 框架，结合即时模式与保留模式",
+      "needs_review": false
+    }
+  ]
+}

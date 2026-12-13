@@ -1,0 +1,12 @@
+{
+  "cloudflare/security-audit-skill": {
+    "fact": "用于多阶段代码安全审计的 Agent Skill，输出可机器读取的核查结果",
+    "analogy": "像按清单分轮检查代码风险的审计员",
+    "needs_review": false
+  },
+  "zed-industries/gpui": {
+    "fact": "面向 Rust 的开源 GPU 加速 UI 框架，结合即时模式与保留模式",
+    "analogy": "像用显卡绘制 Rust 应用界面的工具箱",
+    "needs_review": false
+  }
+}

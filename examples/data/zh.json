@@ -1,0 +1,18 @@
+{
+  "zed-industries/gpui": "面向 Rust 的开源 GPU 加速 UI 框架，结合即时模式与保留模式",
+  "cloudflare/security-audit-skill": "给编程 Agent 用的安全审计技能：分多个阶段做审计，每条发现都经独立验证并以机器可读格式输出",
+  "ACE-Music/ACE-Music-V1-Flash": "面向本地运行的文本生成整首歌曲模型，使用循环式 20 亿参数语言模型、DiT 和音频解码器，提供 MLX、PyTorch/vLLM 及 C++ 实现",
+  "topic:android-app": "安卓应用",
+  "topic:llama-cpp": "llama.cpp",
+  "ybblab/Jiumi": "开源 Android 应用行为与隐私监测工具，无需 Root 即可查看权限访问和网络活动",
+  "topic:kotlin": "Kotlin",
+  "topic:local-ai": "本地 AI",
+  "topic:android": "安卓",
+  "topic:looped-transformer": "循环式 Transformer",
+  "topic:mlx": "MLX",
+  "topic:music-generation": "音乐生成",
+  "topic:song-generation": "歌曲生成",
+  "topic:app-management": "应用管理",
+  "topic:app-monitoring": "应用监测",
+  "topic:appops": "Android 应用操作权限"
+}

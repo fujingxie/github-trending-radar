@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-13",
+  "new_7d": [
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "lang": "Python",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation"
+      ],
+      "stars": 1295,
+      "forks": 100,
+      "created": "2026-12-11",
+      "age_days": 2,
+      "stars_per_day": 647.5,
+      "homepage": "https://acemusic.ai",
+      "delta": null
+    }
+  ],
+  "new_30d": [
+    {
+      "name": "ybblab/Jiumi",
+      "url": "https://github.com/ybblab/Jiumi",
+      "desc": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
+      "lang": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app-management",
+        "app-monitoring",
+        "appops",
+        "kotlin"
+      ],
+      "stars": 2722,
+      "forks": 122,
+      "created": "2026-11-13",
+      "age_days": 30,
+      "stars_per_day": 90.7,
+      "homepage": "https://jiumi.ybblab.com",
+      "delta": null
+    }
+  ],
+  "trending": [
+    {
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "lang": "JavaScript",
+      "stars": 86321,
+      "stars_gained": 1416,
+      "delta": 1008
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "lang": "Rust",
+      "stars": 6028,
+      "stars_gained": 649,
+      "delta": 582
+    }
+  ]
+}
