@@ -4,6 +4,38 @@
 
 仓库只包含代码与一份**经过裁剪的示例数据**。示例取自 2026-12-13 的抓取结果：2 条 Trending、1 条近 7 天新项目、1 条近 30 天新项目；它不是当天完整榜单。示例位于 `examples/`，实际运行生成的 `data/` 和 `日报/` 不会被 Git 跟踪。
 
+## 界面截图
+
+**今日热榜：**一次显示一个项目，左侧是名称与涨星数，右侧是通俗比喻和事实说明。
+
+<img src="docs/screenshots/menubar-today-actual.png" alt="实际运行的 macOS 菜单栏今日热榜" width="680">
+
+**历史热榜：**从日期菜单选择往期榜单，再逐条浏览。
+
+<img src="docs/screenshots/menubar-history-actual.png" alt="实际运行的 macOS 菜单栏历史热榜" width="680">
+
+**中文日报：**可按日期查看洞察、Trending 和新项目榜。
+
+<img src="docs/screenshots/report-example.png" alt="裁剪示例数据生成的中文 HTML 日报" width="800">
+
+两张菜单栏截图来自本机的完整榜单；仓库内只附两条 Trending 示例。日报截图由仓库里的裁剪示例生成。
+
+## 一个项目的文案案例
+
+菜单栏中的项目说明来自 [`examples/data/menu_copy/2026-12-13.json`](examples/data/menu_copy/2026-12-13.json)。例如：
+
+```json
+{
+  "cloudflare/security-audit-skill": {
+    "fact": "用于多阶段代码安全审计的 Agent Skill，输出可机器读取的核查结果",
+    "analogy": "像按清单分轮检查代码风险的审计员",
+    "needs_review": false
+  }
+}
+```
+
+发布后，菜单栏读取 [`examples/data/menu_feed/2026-12-13.json`](examples/data/menu_feed/2026-12-13.json) 中的完成态条目；[示例日报](examples/日报/2026-12-13.html)展示同一天的网页视图。真实使用时，文案应按仓库事实核对，不能仅凭星数推断需求。
+
 ## 环境
 
 - Python 3.9+，仅用标准库；推荐 Python 3.11+。
